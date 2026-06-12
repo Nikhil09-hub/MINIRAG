@@ -3,3 +3,5 @@ langchain
 langchain-text-splitters
 sentence-transformers
 faiss-cpu
+google-genai
+python-dotenv
